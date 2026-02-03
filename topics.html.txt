@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Math Topics</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>Mathematics Topics</h1>
+    <ul>
+        <li>Algebra</li>
+        <li>Geometry</li>
+        <li>Probability</li>
+    </ul>
+</body>
+</html>topics.html
